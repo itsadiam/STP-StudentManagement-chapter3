@@ -1,0 +1,12 @@
+# Compiled files
+*.class
+
+# Build output
+build/
+dist/
+
+# Temporary files
+*.tmp
+
+# Environment configuration
+.env
